@@ -1,0 +1,54 @@
+{
+  "note": "Reading findings for the AIA check. 'source' says who found it: 'mechanical' (aia_check.py finds it from the text), 'Lexifina' (github.com/lexifina/lean-us-law, CC0), or 'reading' (judgment, not proof).",
+  "findings": [
+    {
+      "citation": "35 U.S.C. 119(g)(1)",
+      "kind": "stale reference",
+      "severity": "medium",
+      "explanation": "Defines 'WTO member country' by pointing to section 104(b)(2). AIA § 3(d) repealed section 104 but left this pointer, so the definition now works only by reading repealed text. A clean fix is to define the term in place (it means a member of the World Trade Organization under 19 U.S.C. 3501(10)).",
+      "source": "mechanical; also Lexifina"
+    },
+    {
+      "citation": "35 U.S.C. 6(c)",
+      "kind": "unrepaired by Congress",
+      "severity": "medium",
+      "explanation": "United States v. Arthrex (2021) held that § 6(c) cannot be enforced to the extent it stops the Director from reviewing PTAB final written decisions. It did not strike § 6(c), and the Code's note saying it was 'held unconstitutional' overstates the holding. Congress has not amended § 6(c) since 2011, so Director Review still rests on the Court's remedy and on PTO practice, not on statute.",
+      "source": "Lexifina flagged; scope is my reading"
+    },
+    {
+      "citation": "37 CFR 1.104, 1.131, 1.959, 41.201, 41.202",
+      "kind": "transition law not labeled",
+      "severity": "low",
+      "explanation": "These rules cite pre-AIA 35 U.S.C. 102(e), 102(g), 103(c), 104 and 134(c). Lexifina scores some as dangling references, but AIA § 3(n) keeps pre-AIA law for applications and patents with an effective filing date before March 16, 2013, so the rules still do work. The fault is that the rule text never says 'pre-AIA', as the MPEP does.",
+      "source": "reading"
+    },
+    {
+      "citation": "37 CFR 42.2",
+      "kind": "conflicting definition",
+      "severity": "low",
+      "explanation": "'Board' is defined twice in two sentences: first as the whole Patent Trial and Appeal Board, then as a panel, member or employee acting for it. Every PTAB trial rule using 'Board' reads through this.",
+      "source": "mechanical; also Lexifina"
+    },
+    {
+      "citation": "37 CFR 41.79(e)",
+      "kind": "wrong reference",
+      "severity": "low",
+      "explanation": "Paragraph (e) says comments are filed 'under paragraph (b)' and further rehearing is 'under paragraph (c)'. Comments are governed by (c) and further rehearing by (d).",
+      "source": "Lexifina"
+    },
+    {
+      "citation": "37 CFR 1.956, 1.983, 41.4, 41.8",
+      "kind": "stale reference",
+      "severity": "low",
+      "explanation": "Cite §§ 1.301 to 1.304, which were removed when the judicial review rules moved to 37 CFR part 90.",
+      "source": "mechanical; also Lexifina"
+    },
+    {
+      "citation": "PERA (S.1546) § 101(c)(1)(B)(iii)",
+      "kind": "pre-AIA concept reintroduced",
+      "severity": "medium",
+      "explanation": "PERA measures the art 'as of the date on which the claimed invention is invented'. The AIA removed date-of-invention tests from title 35 (this check finds no 'date of invention' left), and every other novelty and obviousness test now runs from the effective filing date.",
+      "source": "bill check"
+    }
+  ]
+}

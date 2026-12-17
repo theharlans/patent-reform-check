@@ -1,0 +1,155 @@
+{
+  "_about": "Findings from reading the amended text (Coppell, 2026-12-17), each checked against the official words a second time. 'findings' are problems; 'intended' are mechanical warnings judged to be deliberate, with the reason. Bill families: pera, prevail, restore. Severity: high, medium, low.",
+  "findings": [
+    {
+      "bill": "prevail",
+      "citation": "35 U.S.C. 325(f)(1)(B)",
+      "kind": "wrong proceeding",
+      "severity": "high",
+      "words": "a subsequent petition requests an inter partes review of only the additional claims",
+      "explanation": "Chapter 32 (post-grant review) estoppel exception requires a petition for an inter partes review, but clause (C) joins that same petition to the prior post-grant review and institutes it under section 324. Copied from 315(f)(1)(B) without changing the proceeding; read literally, the exception can never be met.",
+      "fix": "Strike 'an inter partes review' and insert 'a post-grant review'.",
+      "basis": "mechanical (parallel check) and reading"
+    },
+    {
+      "bill": "prevail",
+      "citation": "35 U.S.C. 325(e)(1)(A)(ii)",
+      "kind": "wrong proceeding",
+      "severity": "medium",
+      "words": "filed after the date on which the petition to institute an inter partes review is filed",
+      "explanation": "Post-grant review notice deadline runs from the filing of an inter partes review petition. Copied from 315(e)(1)(A)(ii).",
+      "fix": "Strike 'an inter partes review' and insert 'a post-grant review'.",
+      "basis": "mechanical (parallel check) and reading"
+    },
+    {
+      "bill": "prevail",
+      "citation": "35 U.S.C. 318(e), 328(e)",
+      "kind": "misnamed body",
+      "severity": "low",
+      "words": "a final written decision issued by the Patent and Trial Appeal Board",
+      "explanation": "The Board is the Patent Trial and Appeal Board (35 U.S.C. 6(a)). Same slip in both sections, both versions.",
+      "fix": "Strike 'Patent and Trial Appeal Board' and insert 'Patent Trial and Appeal Board'.",
+      "basis": "mechanical (name check)"
+    },
+    {
+      "bill": "prevail",
+      "citation": "35 U.S.C. 312(a)(5) (House version only)",
+      "kind": "punctuation",
+      "severity": "low",
+      "words": "by striking the period at the end and inserting \"and\"",
+      "explanation": "H.R. 3160 sec. 4(b)(2) inserts 'and' where S. 1553 inserts '; and', leaving paragraph (5) with no semicolon before new paragraph (6).",
+      "fix": "Insert '; and' as in S. 1553.",
+      "basis": "mechanical (Senate/House comparison)"
+    },
+    {
+      "bill": "prevail",
+      "citation": "35 U.S.C. 328(f)(2)(B) (House version only)",
+      "kind": "parallel wording",
+      "severity": "low",
+      "words": "review of the decision by the Patent Trial and Appeal Board",
+      "explanation": "H.R. 3160 drops 'applicable', which S. 1553 and the parallel 318(f)(2)(B) both have.",
+      "fix": "Insert 'applicable' before 'decision'.",
+      "basis": "mechanical (Senate/House comparison)"
+    },
+    {
+      "bill": "prevail",
+      "citation": "35 U.S.C. 314(e), 324(f)",
+      "kind": "inconsistent cross-reference",
+      "severity": "low",
+      "words": "a request for rehearing from a determination by the Director under subsection (b)",
+      "explanation": "New 314(e) calls the institution decision a determination 'under subsection (b)' (the timing rule); existing 314(c) calls the same decision the Director's determination 'under subsection (a)'. 324(f) cites (c) the same way while 324(d) cites (a) or (b).",
+      "fix": "Cite 'subsection (a)' in 314(e) and 'subsection (a) or (b)' in 324(f), or 'whether to institute ... under this section'.",
+      "basis": "reading"
+    },
+    {
+      "bill": "prevail",
+      "citation": "35 U.S.C. 315(f)(2), 325(f)(2)",
+      "kind": "category mismatch",
+      "severity": "low",
+      "words": "shall be estopped under this subsection and subsections (c)(1) and (e)(2)",
+      "explanation": "(e)(2) is a rule telling the Director to reject repetitive petitions, not an estoppel on a person. A joined party is 'estopped under' it only loosely.",
+      "fix": "Say the joined party is 'subject to' (c)(1) and (e)(2), or drop (e)(2).",
+      "basis": "reading"
+    },
+    {
+      "bill": "prevail",
+      "citation": "35 U.S.C. 42(c)(2)(B)",
+      "kind": "definition out of scope",
+      "severity": "low",
+      "words": "the Trademark Act of 1946 (as defined in subsection (d)(1))",
+      "explanation": "The definition sits in (d)(1)(B) and by its own words applies only 'In this subsection' (subsection (d)).",
+      "fix": "Cite (d)(1)(B) and make the definitions apply 'In this section'.",
+      "basis": "reading"
+    },
+    {
+      "bill": "prevail",
+      "citation": "35 U.S.C. 42(f)(2)",
+      "kind": "leftover",
+      "severity": "low",
+      "words": "supported by patent fee expenditures, trademark fee expenditures, and appropriations",
+      "explanation": "The annual report still lists appropriations after the bill moves the Office to a fee-funded revolving fund and strikes 'and all appropriations' from 42(b).",
+      "fix": "Strike ', and appropriations' or keep it deliberately for any residual appropriations.",
+      "basis": "reading"
+    },
+    {
+      "bill": "pera",
+      "citation": "35 U.S.C. 101(c)(1)(B)(iii)",
+      "kind": "pre-AIA concept",
+      "severity": "medium",
+      "words": "the state of the applicable art, as of the date on which the claimed invention is invented",
+      "explanation": "Since the America Invents Act, title 35 measures the art from the effective filing date (section 100(i), section 102); the date of invention has no role in the first-inventor-to-file system and is rarely proved. The phrase imports a pre-AIA date.",
+      "fix": "Strike 'the date on which the claimed invention is invented' and insert 'the effective filing date of the claimed invention'.",
+      "basis": "reading"
+    },
+    {
+      "bill": "pera",
+      "citation": "PERA sec. 2(5)(D)(iv) and 35 U.S.C. 101(b)(1)(D), (b)(2)(B)",
+      "kind": "findings vs operative text",
+      "severity": "medium",
+      "words": "An unmodified human gene that is isolated from the human body, but otherwise the same as that gene exists in the human body.",
+      "explanation": "The findings say an isolated but otherwise unchanged gene is excluded. The operative exclusion covers a gene 'as that gene exists in the human body', which an isolated gene arguably is not, and 101(b)(2)(B) lists 'purified, enriched, or otherwise altered' but not 'isolated' (which 101(b)(2)(C) does list for natural materials). The result for isolated genes rests on the findings, not the statute.",
+      "fix": "Add to 101(b)(1)(D) 'including such a gene that is isolated from the human body but otherwise unmodified'.",
+      "basis": "reading"
+    },
+    {
+      "bill": "pera",
+      "citation": "PERA sec. 2(5)(D) and 35 U.S.C. 101(b)(1)(C)(ii)",
+      "kind": "findings vs operative text",
+      "severity": "low",
+      "words": "A process that ... occurs in nature wholly independent of, and prior to, any human activity.",
+      "explanation": "The findings list the exclusions 'the state of the law shall be' but omit this one, which the operative text adds.",
+      "fix": "Add it to the findings, or note the findings are not exhaustive.",
+      "basis": "reading"
+    },
+    {
+      "bill": "restore",
+      "citation": "RESTORE sec. 2(5), (7) and 35 U.S.C. 283(b)",
+      "kind": "findings vs operative text",
+      "severity": "medium",
+      "words": "If, in a case under this title, the court enters a final judgment finding infringement of a right secured by patent",
+      "explanation": "The findings justify the presumption for 'multiple acts of infringement or willful infringement' and 'continuing acts'. The operative text gives it after any final judgment of infringement, including a single past act or an expired patent, with nothing tying it to continuing conduct.",
+      "fix": "Either limit 283(b) to continuing infringement, or rely on the rebuttal to screen those cases and say so.",
+      "basis": "reading"
+    },
+    {
+      "bill": "restore",
+      "citation": "35 U.S.C. 283(b)",
+      "kind": "undefined party",
+      "severity": "low",
+      "words": "the patent owner shall be entitled to a rebuttable presumption",
+      "explanation": "Chapter 29 remedies run to the 'patentee' (section 281; defined in 100(d) to include successors in title). 'Patent owner' is undefined, which invites argument over whether an exclusive licensee who sues gets the presumption.",
+      "fix": "Use 'patentee' to match section 281.",
+      "basis": "reading"
+    }
+  ],
+  "intended": [
+    {"match": "314(e) and 35 U.S.C. 324(f) differ", "reason": "Institution timing is subsection (b) in 314 and (c) in 324; the labels differ by design (see the separate reading finding on which subsection to cite)."},
+    {"match": "315(c)(1) and 35 U.S.C. 325(c)(1) differ", "reason": "Inter partes review is limited to section 311(b) grounds; post-grant review is not, so the single-forum bar covers every ground."},
+    {"match": "315(c)(2) and 35 U.S.C. 325(c)(2) differ", "reason": "The court-judgment bar is (g) in 315 and (h) in 325 because 325 keeps its reissue subsection; 'applicable' is wording only."},
+    {"match": "315(f)(1) and 35 U.S.C. 325(f)(1) differ: after '...or a privy of': 'such'", "reason": "'such a petitioner' and 'a petitioner' mean the same here."},
+    {"match": "315(f)(1)(C) and 35 U.S.C. 325(f)(1)(C) differ", "reason": "Post-grant review has no one-year bar, so no presumption against joinder to overcome."},
+    {"match": "315(g) and 35 U.S.C. 325(h) differ", "reason": "Grounds limited to 311(b) for inter partes review only."},
+    {"match": "315(d) (Joinder) has no counterpart", "reason": "Section 325(d) already has its own joinder rule, which the bill keeps."},
+    {"match": "318(f)(2)(B) and 35 U.S.C. 328(f)(2)(B) differ", "reason": "Reported separately as a House-only wording slip."}
+  ]
+}
